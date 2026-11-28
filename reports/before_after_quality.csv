@@ -1,0 +1,8 @@
+metric,before,after
+COVID source rows,8,5
+COVID invalid dates,1,0
+COVID duplicate keys removed,2,0
+Weather source rows,6,5
+Weather duplicate keys removed,1,0
+Final dataset rows,8,5
+Final missing population values,1,1

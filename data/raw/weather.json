@@ -1,0 +1,44 @@
+[
+  {
+    "city_name": "Bangalore",
+    "observed_on": "2024-01-01",
+    "avg_temp_c": "24.5",
+    "humidity_pct": "68",
+    "precipitation_mm": "0.0"
+  },
+  {
+    "city_name": "Bengaluru",
+    "observed_on": "2024-01-01",
+    "avg_temp_c": null,
+    "humidity_pct": "70",
+    "precipitation_mm": "0.2"
+  },
+  {
+    "city_name": "BENGALURU",
+    "observed_on": "2024/01/02",
+    "avg_temp_c": "25.0",
+    "humidity_pct": "65",
+    "precipitation_mm": "0"
+  },
+  {
+    "city_name": "Mysore",
+    "observed_on": "Jan 03, 2024",
+    "avg_temp_c": "22.1",
+    "humidity_pct": null,
+    "precipitation_mm": "0.0"
+  },
+  {
+    "city_name": "Mangalore",
+    "observed_on": "2024-01-04",
+    "avg_temp_c": "27.0",
+    "humidity_pct": "81",
+    "precipitation_mm": "N/A"
+  },
+  {
+    "city_name": "Hyderabad",
+    "observed_on": "2024-01-05",
+    "avg_temp_c": "23.7",
+    "humidity_pct": "52",
+    "precipitation_mm": "0.0"
+  }
+]

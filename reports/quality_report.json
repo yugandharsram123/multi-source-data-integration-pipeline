@@ -1,0 +1,108 @@
+{
+  "project": "Multi-Source Data Integration and Cleaning Pipeline",
+  "dataset_note": "Synthetic demonstration data; not official public-health or weather statistics.",
+  "sources": {
+    "covid_csv": {
+      "raw_rows": 8,
+      "invalid_date_rows": 1,
+      "duplicate_keys_removed": 2,
+      "missing_values_before_cleaning": {
+        "city": 0,
+        "state": 0,
+        "report_date": 0,
+        "confirmed_cases": 3,
+        "deaths": 1,
+        "recoveries": 2
+      },
+      "imputed_values": {
+        "confirmed_cases": 1,
+        "deaths": 0,
+        "recoveries": 1
+      },
+      "clean_rows": 5,
+      "missing_values_after_cleaning": {
+        "city": 0,
+        "report_date": 0,
+        "state": 0,
+        "confirmed_cases": 0,
+        "deaths": 0,
+        "recoveries": 0
+      }
+    },
+    "population_excel": {
+      "raw_rows": 5,
+      "duplicate_city_rows_removed": 0,
+      "missing_values_before_cleaning": {
+        "city": 0,
+        "state": 0,
+        "population": 1
+      },
+      "clean_rows": 5,
+      "missing_values_after_cleaning": {
+        "city": 0,
+        "state": 0,
+        "population": 1
+      }
+    },
+    "weather_json": {
+      "raw_rows": 6,
+      "invalid_date_rows": 0,
+      "duplicate_keys_removed": 1,
+      "missing_values_before_cleaning": {
+        "city": 0,
+        "report_date": 0,
+        "avg_temp_c": 1,
+        "humidity_pct": 1,
+        "precipitation_mm": 0
+      },
+      "imputed_values": {
+        "avg_temp_c": 0,
+        "humidity_pct": 1,
+        "precipitation_mm": 1
+      },
+      "clean_rows": 5,
+      "missing_values_after_cleaning": {
+        "city": 0,
+        "report_date": 0,
+        "avg_temp_c": 0,
+        "humidity_pct": 0,
+        "precipitation_mm": 0
+      }
+    }
+  },
+  "final_dataset": {
+    "rows": 5,
+    "missing_values": {
+      "city": 0,
+      "state": 0,
+      "report_date": 0,
+      "confirmed_cases": 0,
+      "deaths": 0,
+      "recoveries": 0,
+      "population": 1,
+      "avg_temp_c": 0,
+      "humidity_pct": 0,
+      "precipitation_mm": 0
+    },
+    "duplicate_city_date_keys": 0,
+    "rows_without_population_match": 1,
+    "rows_without_weather_match": 0,
+    "columns": [
+      "city",
+      "state",
+      "report_date",
+      "confirmed_cases",
+      "deaths",
+      "recoveries",
+      "population",
+      "avg_temp_c",
+      "humidity_pct",
+      "precipitation_mm"
+    ]
+  },
+  "outputs": {
+    "cleaned_csv": "data/processed/cleaned_city_metrics.csv",
+    "sqlite_database": "database/analytics.db",
+    "sqlite_table": "daily_city_metrics"
+  }
+}

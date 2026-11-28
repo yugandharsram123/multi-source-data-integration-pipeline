@@ -1,0 +1,9 @@
+ City ,State Name,Report Date,Confirmed Cases,Deaths,Recoveries
+Bengaluru,Karnataka,2024-01-01,120,2,75
+ BANGALORE , karnataka ,2024/01/02,"1,250",3,780
+Bangalore,KARNATAKA,2024-01-02,,4,
+Mysore,KARNATAKA,"Jan 03, 2024",85,1,60
+Mysuru,Karnataka,2024-01-03,,,62
+MANGALORE,Karnataka,2024-01-04,55,1,40
+Hyderabad,Telangana,2024-01-05,,0,N/A
+Bengaluru,Karnataka,not-a-date,30,0,20
